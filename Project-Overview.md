@@ -24,10 +24,11 @@ The moisture reading as a probe available to the RPI and able to emit that data 
 Messages from the remote probe should be sent to a file or a dashboard or some kind of service to be charted or at least reviewed.
 
 ```mermaod
-
 flowchart LR
-    A[Wood Pile] --> B[Moisture Sensor] --> C[Raspberry Pi] --> D[Wifi] --> E[Server]
-
+    A[Wood Pile] --> B[Moisture Sensor]
+    B --> C[Raspberry Pi]
+    C --> D[Wifi]
+    D --> E[Server]
 ```
 
 # Target Build System
