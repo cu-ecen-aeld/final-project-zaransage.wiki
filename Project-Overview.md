@@ -1,4 +1,4 @@
-# Overview
+# Overview: Project StackWarden
 
 As a person who has a combination of electric mini split, electric resistive heating, oil heat and wood stove, I have to balance the types of fuels and their readiness throughout the year.
 While I could look at all of the types of heating fuel sources, the one which is the least accessible but most critical for timing, is wood.
