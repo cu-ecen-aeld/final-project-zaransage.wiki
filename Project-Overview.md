@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 
 As a person who has a combination of electric mini split, electric resistive heating, oil heat and wood stove, I have to balance the types of fuels and their readiness throughout the year.
@@ -23,7 +21,7 @@ The moisture reading as a probe available to the RPI and able to emit that data 
 
 Messages from the remote probe should be sent to a file or a dashboard or some kind of service to be charted or at least reviewed.
 
-```mermaod
+```mermaid
 flowchart LR
     A[Wood Pile] --> B[Moisture Sensor]
     B --> C[Raspberry Pi]
@@ -60,7 +58,8 @@ I plan on using the lessons learned in the MQTT portion of the class to handle e
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
+
+Primary project page: https://github.com/users/zaransage/projects/2/views/1?groupedBy%5BcolumnId%5D=367603255
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
