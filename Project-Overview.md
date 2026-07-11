@@ -1,26 +1,59 @@
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
 
+As a person who has a combination of electric mini split, electric resistive heating, oil heat and wood stove, I have to balance the types of fuels and their readiness throughout the year.
+While I could look at all of the types of heating fuel sources, the one which is the least accessible but most critical for timing, is wood.
+
+The moisture level and the general health of the wood pile, or stack depending on the level of processing, determines how much other fuels I can offset.
+
+However, getting this data remotely is non-trivial or at least, expensive from what I can find.
+
+Therefore, as an engineer, I want to build a remote sensing station, in which measurement of a wood log's moisture content is continually tested, so that I can prepare the pile or the processing based on that information and be given an event to wait for, vs scheduling time to constantly check the pile manually.
+
+This is the first pass of a remote wood pile moisture sensor, which will let me to check the relative moisture of a log in my wood pile for winter fuel. If this works well, the platform will support other sensor bundles for the other fuel types.
+
+The setup intends to use as many reusable parts, such as soda bottles or other items as possible to permit the system to operate in poor weather year round.
+
+The probe at this time, will either need to be a cost effective commercial probe which can be adapted to use by the RPI's GPIO and interpreted or it needs to be made.
+
+If the probe need to be made, an impedance measurement will need to be made and a commercial probe will be used to calibrate basic sensitivity.
+
+The moisture reading as a probe available to the RPI and able to emit that data in such a way that it can function as a remote sensing station, is the real goal. The handling of the probe may take some development.
+
+Messages from the remote probe should be sent to a file or a dashboard or some kind of service to be charted or at least reviewed.
+
+```mermaod
+
+flowchart LR
+    A[Wood Pile] --> B[Moisture Sensor] --> C[Raspberry Pi] --> D[Wifi] --> E[Server]
+
+```
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+I plan on using the Yocto build system.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+I am going to use the Raspberry pi (RPI) 4 Model B/8GB.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+I have sourced this device myself.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
+I may use an open source MQTT server and potentially grafana to plot the data. Minimum, I would use libraoffice spreadsheets to render the data into graphics to see the moisture change over time.
+
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+For the core image, I plan to use the AESD Socket and build image materials as the base. I may be able to reuse the driver interactions for the probe, depending on what I find when I start to inspect the hardware of the probe, which has yet to arrive at the start of this.
+
+I am also considering using the socket server on more than one side- potentially on the remote side with the probe and the server side.
+
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+I plan on using the lessons learned in the MQTT portion of the class to handle either data transfer, or commands or telemetry.
+
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
@@ -33,13 +66,3 @@ Buildroot or Yocto Repository will be hosted at [TBD]
 ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
-
-# Schedule Page
-TBD: Include link to shared schedule wiki page below.
