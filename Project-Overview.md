@@ -49,7 +49,6 @@ flowchart LR
 
 ```
 
-
 # Target Build System
 I plan on using the Yocto build system.
 
@@ -81,7 +80,6 @@ I plan on using the lessons learned in the MQTT portion of the class to handle e
 I am going to use the previous lessons for both the yocto build project for the image.
 
 
-
 # Source Code Organization
 
 Primary project page: https://github.com/users/zaransage/projects/2/views/1?groupedBy%5BcolumnId%5D=367603255
@@ -90,3 +88,7 @@ Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld
 
 Application StackWardern specific code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zaransage
 
+
+# Team Members
+
+1. Dana Marble
