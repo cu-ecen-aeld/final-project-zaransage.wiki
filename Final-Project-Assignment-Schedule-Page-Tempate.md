@@ -39,3 +39,7 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
 | Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
 
+
+## References
+
+1. Sourced from this board: https://github.com/users/zaransage/projects/2/views/1?layout=board
