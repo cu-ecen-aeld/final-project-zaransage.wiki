@@ -48,6 +48,8 @@ For the core image, I plan to use the AESD Socket and build image materials as t
 
 I am also considering using the socket server on more than one side- potentially on the remote side with the probe and the server side.
 
+1. https://github.com/cu-ecen-aeld/assignment-9-zaransage
+2. https://github.com/cu-ecen-aeld/assignments-3-and-later-zaransage
 
 # New Content
 
@@ -61,8 +63,7 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 
 Primary project page: https://github.com/users/zaransage/projects/2/views/1?groupedBy%5BcolumnId%5D=367603255
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/assignment-9-zaransage).
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application Stack Wardern specific code will be hosted in in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
