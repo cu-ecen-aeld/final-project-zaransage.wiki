@@ -21,13 +21,34 @@ The moisture reading as a probe available to the RPI and able to emit that data 
 
 Messages from the remote probe should be sent to a file or a dashboard or some kind of service to be charted or at least reviewed.
 
+### Scenario 1:
+
 ```mermaid
+
 flowchart LR
     A[Wood Pile] --> B[Moisture Sensor]
     B --> C[Raspberry Pi]
     C --> D[Wifi]
     D --> E[Server]
 ```
+### Scenarion 2:
+
+```mermaid
+
+flowchart LR
+    A[Moisture Sensor] --> B[Camera] --> C[Local Model Processing] --> D[Metrics] --> E[Server DB Storage]
+
+```
+
+### Scenario 3:
+
+```mermaid
+
+flowchart LR
+    A[Moisture Sensor] --> B[Photo Transistor or Resister per LED] --> C[GPIO pins RPI] --> D[Register each value per dedicated pin] --> E[Metrics] --> F[Server DB Storage]
+
+```
+
 
 # Target Build System
 I plan on using the Yocto build system.
@@ -38,15 +59,15 @@ I am going to use the Raspberry pi (RPI) 4 Model B/8GB.
 I have sourced this device myself.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
 I may use an open source MQTT server and potentially grafana to plot the data. Minimum, I would use libraoffice spreadsheets to render the data into graphics to see the moisture change over time.
+I am also going to see if I can use Open CV as a viable way to read the probe data consistentely.
 
 # Previously Discussed Content
 
 For the core image, I plan to use the AESD Socket and build image materials as the base. I may be able to reuse the driver interactions for the probe, depending on what I find when I start to inspect the hardware of the probe, which has yet to arrive at the start of this.
 
-I am also considering using the socket server on more than one side- potentially on the remote side with the probe and the server side.
+I am also considering using the socket server on more than one side, potentially on the remote side with the probe and the server side to share data.
 
 1. https://github.com/cu-ecen-aeld/assignment-9-zaransage
 2. https://github.com/cu-ecen-aeld/assignments-3-and-later-zaransage
@@ -57,7 +78,9 @@ I plan on using the lessons learned in the MQTT portion of the class to handle e
 
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+I am going to use the previous lessons for both the yocto build project for the image.
+
+
 
 # Source Code Organization
 
@@ -65,5 +88,5 @@ Primary project page: https://github.com/users/zaransage/projects/2/views/1?grou
 
 Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/assignment-9-zaransage).
 
-Application Stack Wardern specific code will be hosted in in a repository at [TBD]
+Application StackWardern specific code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zaransage
 
