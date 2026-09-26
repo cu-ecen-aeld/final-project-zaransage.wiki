@@ -84,9 +84,9 @@ I am going to use the previous lessons for both the yocto build project for the 
 
 Primary project page: https://github.com/users/zaransage/projects/2/views/1?groupedBy%5BcolumnId%5D=367603255
 
-Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld/assignment-9-zaransage).
+StackWardern specific RPI image and yocto code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zaransage
 
-Application StackWardern specific code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zaransage
+The actual application code for the StackWarden is https://github.com/zaransage/StackWarden 
 
 
 # Team Members
