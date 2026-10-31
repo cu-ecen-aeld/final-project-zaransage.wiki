@@ -1,4 +1,4 @@
-This page is for the final project related scheduling tasks.
+This page is for the final project related scheduling tasks
 
 ## Helpful markdown links:
 [organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
@@ -18,28 +18,17 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Set up Repository](https://github.com/zaransage/StackWarden/issues/6)                        |
-| Sprint 1     | :heavy_check_mark:  | Dana              | [Moisture Probe Data Input Prototype 2](https://github.com/zaransage/StackWarden/issues/13)   |
-| Sprint 1     | :heavy_check_mark:  | Dana              | [Complete Materials for week 1 assignment](https://github.com/zaransage/StackWarden/issues/8) |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | [Moisture Probe Data Input Prototype 1](https://github.com/zaransage/StackWarden/issues/9) 
+| Sprint 1     | :heavy_plus_sign:   | Dana              | [Moisture Probe Data Input Prototype 2](https://github.com/zaransage/StackWarden/issues/13)   |
+| Sprint 1     | :heavy_plus_sign:   | Dana              | [Complete Materials for week 1 assignment](https://github.com/zaransage/StackWarden/issues/8) |
+| Sprint 1     | :heavy_plus_sign:   | Dana              | [Moisture Probe Data Input Prototype 1](https://github.com/zaransage/StackWarden/issues/9)   |
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Select chassis and protective case](https://github.com/zaransage/StackWarden/issues/1)       |
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Acquire Wood Moisture Probe](https://github.com/zaransage/StackWarden/issues/3)              |
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Acquire Raspberry Pi](https://github.com/zaransage/StackWarden/issues/4)                     |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | [Acquire power station](https://github.com/zaransage/StackWarden/issues/5)
-|
-| Sprint 1 | :heavy_check_mark: | Dana | [Deploy Yocto image on Raspberry Pi 4](https://github.com/zaransage/StackWarden/issues/2) 
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
-| Sprint 1     | :heavy_plus_sign:   | Dana              | []() |
+| Sprint 1     | :heavy_check_mark:  | Dana              | [Acquire power station](https://github.com/zaransage/StackWarden/issues/5)                    |
+| Sprint 1     | :heavy_check_mark:  | Dana              | [Deploy Yocto image onto Raspberry Pi](https://github.com/zaransage/StackWarden/issues/2)      |
+| Sprint 1     | :heavy_check_mark:  | Dana              | [Test solar and battery discharge](https://github.com/zaransage/StackWarden/issues/7)         |
+| Sprint 2     | :x:                 | Dana              | [Test analog-to-digital adapters](https://github.com/zaransage/StackWarden/issues/11)         |
+| Sprint 2     | :x:                 | Dana              | [OpenCV camera-reading experiment](https://github.com/zaransage/StackWarden/issues/14)        |
 
 
 ## References
