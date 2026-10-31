@@ -49,6 +49,23 @@ flowchart LR
 
 ```
 
+### Scenario 4: Current Selected Architecture
+
+```mermaid
+flowchart LR
+    A["Wood moisture meter LED display"] --> B["12 phototransistors: 4 x 3 array"]
+    B --> C["Three ADS1115, I2C or GPIO expanded ADCs"]
+    C --> D["Raspberry Pi 4: Yocto Linux"]
+    D --> E["Wi-Fi and MQTT broker"]
+    E --> F["Remote logging and reporting"]
+```
+
+#### Current Selected approach:
+
+The project will use phototransistors positioned against the commercial moisture meter's LED display. Each sensor produces an analog signal, read through I2C analog to digital converters (ADC) by the Raspberry Pi. Specific transistor which fires will provide the indication of how much moisture is read. The meter has approximately 13 LED positions.
+
+The planned configuration uses a 4 x 3 phototransistor array with up to 12 ADC channels. 
+
 # Target Build System
 I plan on using the Yocto build system.
 
@@ -59,8 +76,8 @@ I have sourced this device myself.
 
 # Open Source Projects Used
 
-I may use an open source MQTT server and potentially grafana to plot the data. Minimum, I would use libraoffice spreadsheets to render the data into graphics to see the moisture change over time.
-I am also going to see if I can use Open CV as a viable way to read the probe data consistentely.
+I may use an open source MQTT server and potentially Grafana to plot the data. Minimum, I would use LibreOffice spreadsheets to render the data into graphics to see the moisture change over time.
+I am also going to see if I can use Open CV as a viable way to read the probe data consistently.
 
 # Previously Discussed Content
 
@@ -77,14 +94,14 @@ I plan on using the lessons learned in the MQTT portion of the class to handle e
 
 
 # Shared Material
-I am going to use the previous lessons for both the yocto build project for the image.
+I am going to use the previous lessons for both the Yocto build project for the image.
 
 
 # Source Code Organization
 
 Primary project page: https://github.com/users/zaransage/projects/2/views/1?groupedBy%5BcolumnId%5D=367603255
 
-StackWardern specific RPI image and yocto code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zaransage
+StackWardern specific RPI image and Yocto code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-zaransage
 
 The actual application code for the StackWarden is https://github.com/zaransage/StackWarden 
 
