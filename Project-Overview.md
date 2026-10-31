@@ -88,6 +88,12 @@ StackWardern specific RPI image and yocto code will be hosted in in a repository
 
 The actual application code for the StackWarden is https://github.com/zaransage/StackWarden 
 
+# Schedule and Issue Tracking
+
+- [Final Project Schedule](https://github.com/cu-ecen-aeld/final-project-zaransage/wiki/Final-Project-Assignment-Schedule-Page)
+- [StackWarden Issues](https://github.com/zaransage/StackWarden/issues)
+- [GitHub Project Board](https://github.com/users/zaransage/projects/2)
+
 
 # Team Members
 
