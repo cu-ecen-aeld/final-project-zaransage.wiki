@@ -27,7 +27,7 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Acquire power station](https://github.com/zaransage/StackWarden/issues/5)                    |
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Deploy Yocto image onto Raspberry Pi](https://github.com/zaransage/StackWarden/issues/2)      |
 | Sprint 1     | :heavy_check_mark:  | Dana              | [Test solar and battery discharge](https://github.com/zaransage/StackWarden/issues/7)         |
-| Sprint 2     | :x:                 | Dana              | [Test analog-to-digital adapters](https://github.com/zaransage/StackWarden/issues/11)         |
+| Sprint 2     | :x:                 | Dana              | [Test digital to analog adapters](https://github.com/zaransage/StackWarden/issues/11)         |
 | Sprint 2     | :x:                 | Dana              | [OpenCV camera-reading experiment](https://github.com/zaransage/StackWarden/issues/14)        |
 
 
