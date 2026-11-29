@@ -13,9 +13,11 @@ This is the first pass of a remote wood pile moisture sensor, which will let me 
 
 The setup intends to use as many reusable parts, such as soda bottles or other items as possible to permit the system to operate in poor weather year round.
 
-The probe at this time, will either need to be a cost effective commercial probe which can be adapted to use by the RPI's GPIO and interpreted or it needs to be made.
+The probe will be a cost effective commercial probe which can be adapted to use by the RPI's GPIO and interpreted or it needs to be made.
 
-If the probe need to be made, an impedance measurement will need to be made and a commercial probe will be used to calibrate basic sensitivity.
+1. Probe today is a Triplett MS40 Moisture Meter.
+
+If the probe need to be made, an impedance measurement will need to be made and a commercial probe will be used to calibrate basic sensitivity. (Still only need to consider this if the current probe fails).
 
 The moisture reading as a probe available to the RPI and able to emit that data in such a way that it can function as a remote sensing station, is the real goal. The handling of the probe may take some development.
 
