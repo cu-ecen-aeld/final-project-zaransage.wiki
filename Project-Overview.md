@@ -82,15 +82,21 @@ I am also going to see if I can use Open CV as a viable way to read the probe da
 
 I have a few projects I want to consider for MQTT brokers and interfacing with some of the analog to digital converters.
 
-1. Eclipse Mosquitto: https://mosquitto.org/
-    . MQTT broker for receiving StackWarden telemetry. 
-    . Intended deployment is a container on a local network VM or server, with Raspberry Pi hosting as an alternative.
+1. Eclipse Mosquitto: https://mosquitto.org
+    a. MQTT broker for receiving StackWarden telemetry. 
+    b. Intended deployment is a container on a local network VM or server, with Raspberry Pi hosting as an alternative.
 
 2. Eclipse Paho: https://github.com/eclipse-paho/paho.mqtt.c
-    . Candidate MQTT client library for publishing sensor measurements from the Raspberry Pi.
+    a. Candidate MQTT client library for publishing sensor measurements from the Raspberry Pi.
 
 3. Linux I2C interface: https://docs.kernel.org/i2c/dev-interface.html  
-    . Used to communicate with ADS1115 analog to digital converters.
+    a. Used to communicate with ADS1115 analog to digital converters.
+
+4. OpenCV: https://opencv.org
+    a. May use this for interpreting signal.
+
+5. Grafana: https://grafana.com/oss/grafana
+    a. May use this for viewing telemetry on status of moisture.
 
 # Previously Discussed Content
 
