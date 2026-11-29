@@ -77,7 +77,20 @@ I have sourced this device myself.
 # Open Source Projects Used
 
 I may use an open source MQTT server and potentially Grafana to plot the data. Minimum, I would use LibreOffice spreadsheets to render the data into graphics to see the moisture change over time.
+
 I am also going to see if I can use Open CV as a viable way to read the probe data consistently.
+
+I have a few projects I want to consider for MQTT brokers and interfacing with some of the analog to digital converters.
+
+1. Eclipse Mosquitto: https://mosquitto.org/
+    . MQTT broker for receiving StackWarden telemetry. 
+    . Intended deployment is a container on a local network VM or server, with Raspberry Pi hosting as an alternative.
+
+2. Eclipse Paho: https://github.com/eclipse-paho/paho.mqtt.c
+    . Candidate MQTT client library for publishing sensor measurements from the Raspberry Pi.
+
+3. Linux I2C interface: https://docs.kernel.org/i2c/dev-interface.html  
+    . Used to communicate with ADS1115 analog to digital converters.
 
 # Previously Discussed Content
 
